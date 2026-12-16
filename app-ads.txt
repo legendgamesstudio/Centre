@@ -1,13 +1,21 @@
 ##Admob
+google.com, pub-1955704963375902, DIRECT, f08c47fec0942fa0
+google.com, pub-6164001457341180, DIRECT, f08c47fec0942fa0
 google.com, pub-2397464549756746, DIRECT, f08c47fec0942fa0
+google.com, pub-7132755406510632, DIRECT, f08c47fec0942fa0
 google.com, pub-3321443620948699, DIRECT, f08c47fec0942fa0
-##Meta
-facebook.com, 2596731230688362, DIRECT, c3e20eee3f780d68
+facebook.com, 1379123536033855, RESELLER, c3e20eee3f780d68
+facebook.com, 26929306676756846, RESELLER, c3e20eee3f780d68
+
+
+## Meta
+facebook.com, 1379123536033855, DIRECT, c3e20eee3f780d68
+
 ## Pangle
 
 pangleglobal.com,5021324,DIRECT
  
-##Liftoff
+Liftoff
 vungle.com, 67262b3ffe17f9001171580a, DIRECT, c107d686becd2d77
 33across.com, 001Pg0000197KcKIAU, RESELLER, bbea06d9c4d2853c
 Contextweb.com, 562852, RESELLER, 89ff185a4c4e857c
